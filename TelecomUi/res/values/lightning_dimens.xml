@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LightningOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+  <dimen name="lightning_row_outer_radius">26dp</dimen>
+  <dimen name="lightning_row_inner_radius">8dp</dimen>
+  <dimen name="lightning_row_gap">3dp</dimen>
+  <dimen name="lightning_screen_margin">16dp</dimen>
+  <dimen name="lightning_section_text_size">13sp</dimen>
+  <dimen name="lightning_backdrop_blur_radius">14dp</dimen>
+</resources>
