@@ -45,6 +45,7 @@ public class EnableAccountPreferenceActivity extends Activity {
             actionBar.setDisplayHomeAsUpEnabled(true);
         }
         SettingsConstants.setupEdgeToEdge(this);
+        LightningSettingsStyle.apply(this);
     }
 
     /** ${inheritDoc} */
