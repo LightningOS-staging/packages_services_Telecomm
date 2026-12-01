@@ -96,6 +96,7 @@ public class BlockedNumbersActivity extends ListActivity
     public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.xml.activity_blocked_numbers);
+        LightningSettingsStyle.apply(this);
 
         ActionBar actionBar = getActionBar();
         if (actionBar != null) {
