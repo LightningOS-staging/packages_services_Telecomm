@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 LightningOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+  <style name="Theme.Lightning.Settings" parent="@android:style/Theme.DeviceDefault.DayNight">
+    <item name="lightningSettings">true</item>
+    <item name="android:forceDarkAllowed">false</item>
+    <item name="android:windowBackground">@color/lightning_background</item>
+    <item name="android:colorBackground">@color/lightning_background</item>
+    <item name="android:windowContentOverlay">@null</item>
+    <item name="android:statusBarColor">@android:color/transparent</item>
+    <item name="android:navigationBarColor">@android:color/transparent</item>
+    <item name="android:windowLightStatusBar">@bool/lightning_light_bars</item>
+    <item name="android:windowLightNavigationBar">@bool/lightning_light_bars</item>
+    <item name="android:actionBarStyle">@style/Lightning.Settings.ActionBar</item>
+    <item name="android:actionModeBackground">@color/lightning_background</item>
+    <item name="android:colorPrimary">@color/lightning_background</item>
+    <item name="android:colorAccent">@color/lightning_primary</item>
+    <item name="android:colorControlNormal">@color/lightning_on_surface</item>
+    <item name="android:colorControlActivated">@color/lightning_primary</item>
+    <item name="android:textColorPrimary">@color/lightning_on_surface</item>
+    <item name="android:textColorSecondary">@color/lightning_on_surface_variant</item>
+    <item name="android:listDivider">@null</item>
+    <item name="android:switchStyle">@style/Lightning.Switch</item>
+  </style>
+
+  <style name="Lightning.Settings.ActionBar" parent="@android:style/Widget.DeviceDefault.ActionBar.Solid">
+    <item name="android:background">@android:color/transparent</item>
+    <item name="android:backgroundStacked">@android:color/transparent</item>
+    <item name="android:elevation">0dp</item>
+    <item name="android:height">72dp</item>
+    <item name="android:titleTextStyle">@style/Lightning.Settings.Title</item>
+  </style>
+
+  <style name="Lightning.Settings.Title" parent="@android:style/TextAppearance.DeviceDefault.Widget.ActionBar.Title">
+    <item name="android:textColor">@color/lightning_on_surface</item>
+    <item name="android:textSize">28sp</item>
+  </style>
+
+  <style name="Lightning.Switch" parent="@android:style/Widget.Material.CompoundButton.Switch">
+    <item name="android:switchMinWidth">52dp</item>
+    <item name="android:track">@drawable/lightning_switch_track</item>
+    <item name="android:thumb">@drawable/lightning_switch_thumb</item>
+    <item name="android:showText">false</item>
+  </style>
+</resources>
