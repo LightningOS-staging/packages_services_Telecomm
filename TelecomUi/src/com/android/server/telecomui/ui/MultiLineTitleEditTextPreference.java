@@ -22,6 +22,8 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.widget.TextView;
 
+import com.android.server.telecomui.R;
+
 /**
  * This class is used in respond_via_sms_settings.xml
  *
@@ -59,6 +61,16 @@ public class MultiLineTitleEditTextPreference extends EditTextPreference {
     }
 
     private void init() {
-        setLayoutResource(com.android.server.telecom.R.layout.preference_multiline_title_edittext);
+        setLayoutResource(R.layout.lightning_preference);
+    }
+
+    @Override
+    protected void onBindView(View view) {
+        super.onBindView(view);
+        TextView title = view.findViewById(android.R.id.title);
+        if (title != null) {
+            title.setMaxLines(Integer.MAX_VALUE);
+            title.setEllipsize(null);
+        }
     }
 }
