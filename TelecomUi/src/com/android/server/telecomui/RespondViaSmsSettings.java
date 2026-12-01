@@ -36,6 +36,7 @@ import android.widget.Button;
 import com.android.server.telecom.QuickResponseUtils;
 import com.android.server.telecom.ui.UiConstants;
 import com.android.server.telecomui.R;
+import com.android.server.telecomui.settings.LightningSettingsStyle;
 
 // TODO: This class is newly copied into Telecom (com.android.server.telecom) from it previous
 // location in Telephony (com.android.phone). User's preferences stored in the old location
@@ -101,6 +102,7 @@ public class RespondViaSmsSettings extends PreferenceActivity
             // set the talkback voice prompt to "Back" instead of "Navigate Up"
             actionBar.setHomeActionContentDescription(R.string.back);
         }
+        LightningSettingsStyle.apply(this);
     }
 
     // Preference.OnPreferenceChangeListener implementation
