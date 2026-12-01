@@ -61,29 +61,45 @@
                         android:orientation="vertical"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:paddingTop="@dimen/blocked_numbers_large_padding"
-                        android:paddingStart="@dimen/blocked_numbers_large_padding"
-                        android:paddingEnd="@dimen/blocked_numbers_large_padding">
+                        android:paddingTop="8dp">
 
                     <TextView
-                            android:layout_width="wrap_content"
+                            android:layout_width="match_parent"
                             android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/lightning_screen_margin"
+                            android:layout_marginEnd="@dimen/lightning_screen_margin"
+                            android:background="@drawable/lightning_row_single"
+                            android:paddingStart="20dp"
+                            android:paddingTop="16dp"
+                            android:paddingEnd="20dp"
+                            android:paddingBottom="16dp"
                             android:text="@string/blocked_numbers_msg"
-                            android:paddingBottom="@dimen/blocked_numbers_extra_large_padding"
+                            android:textColor="@color/lightning_on_surface_variant"
+                            android:textSize="15sp"
+                            android:lineSpacingExtra="2dp"
                             android:clickable="false"
-                            android:longClickable="false"
-                            style="@style/BlockedNumbersTextPrimary2" />
+                            android:longClickable="false" />
 
                     <TextView
                             android:id="@+id/add_blocked"
-                            android:layout_width="wrap_content"
+                            android:layout_width="match_parent"
                             android:layout_height="wrap_content"
+                            android:layout_marginStart="@dimen/lightning_screen_margin"
+                            android:layout_marginTop="12dp"
+                            android:layout_marginEnd="@dimen/lightning_screen_margin"
+                            android:background="@drawable/lightning_row_single"
+                            android:foreground="?android:attr/selectableItemBackground"
+                            android:drawableStart="@drawable/lightning_ic_add"
+                            android:drawablePadding="16dp"
+                            android:drawableTint="@color/lightning_primary"
+                            android:fontFamily="sans-serif-medium"
+                            android:gravity="center_vertical"
+                            android:minHeight="64dp"
+                            android:paddingStart="20dp"
+                            android:paddingEnd="20dp"
                             android:text="@string/block_number"
-                            android:layout_marginBottom="@dimen/blocked_numbers_button_bottom_margin"
-                            android:paddingTop="@dimen/blocked_numbers_button_large_padding"
-                            android:paddingBottom="@dimen/blocked_numbers_button_large_padding"
-                            style="@style/BlockedNumbersButton"
-                            android:background="?android:attr/selectableItemBackgroundBorderless" />
+                            android:textColor="@color/lightning_primary"
+                            android:textSize="17sp" />
 
                     <ProgressBar
                             android:id="@+id/progress_bar"
